@@ -1,0 +1,18 @@
+BANK MARKETING — FAZ 3 MODEL KARŞILAŞTIRMA RAPORU
+=====================================================
+Birincil seçim metriği: validation PR-AUC
+En iyi baseline model: random_forest
+Validation accuracy: 0.7871
+Validation precision: 0.3009
+Validation recall: 0.6191
+Validation F1: 0.4049
+Validation ROC-AUC: 0.7715
+Validation PR-AUC: 0.4072
+Seçilen öznitelik sayısı: 27
+
+Yöntem notları:
+- Test kümesi model seçimi sırasında kullanılmadı.
+- 5 katlı StratifiedKFold yalnızca train kümesinde çalıştı.
+- L1 tabanlı SelectFromModel her fold içinde yeniden fit edildi.
+- class_weight='balanced' ile azınlık sınıfı dikkate alındı.
+- Faz 4'te en iyi model validation verisine göre ayarlanacaktır.

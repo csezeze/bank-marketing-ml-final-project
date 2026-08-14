@@ -1,0 +1,26 @@
+BANK MARKETING — FAZ 4 HİPERPARAMETRE AYARLAMA RAPORU
+=========================================================
+Aranan aday sayısı: 15
+Çapraz doğrulama katı: 3
+Optimizasyon metriği: CV PR-AUC
+En iyi CV PR-AUC: 0.3978
+Baseline validation PR-AUC: 0.4072
+Tuned validation PR-AUC: 0.4164
+Tuned validation F1: 0.4107
+Validation kararına göre seçilen model: tuned_random_forest
+
+En iyi hiperparametreler:
+{
+  "classifier__n_estimators": 250,
+  "classifier__min_samples_split": 10,
+  "classifier__min_samples_leaf": 8,
+  "classifier__max_features": "log2",
+  "classifier__max_depth": 16,
+  "classifier__class_weight": "balanced_subsample"
+}
+
+Yöntem notları:
+- Arama ve refit yalnızca train kümesinde yapıldı.
+- Validation yalnızca aday ile baseline arasında seçim için kullanıldı.
+- Test kümesi açılmadı ve nihai performans raporlanmadı.
+- Faz 5'te seçilen yapı train+validation üzerinde yeniden eğitilecektir.

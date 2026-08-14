@@ -1,0 +1,18 @@
+BANK MARKETING — FAZ 2 ÖN İŞLEME RAPORU
+=============================================
+Ham özellik sayısı: 16
+Dönüştürülmüş özellik sayısı: 53
+Train boyutu: (27126, 53)
+Validation boyutu: (9042, 53)
+Test boyutu: (9043, 53)
+Dönüşüm sonrası eksik değer: 0
+
+Uygulanan kararlar:
+- duration veri sızıntısı nedeniyle çıkarıldı.
+- Kategorik eksikler 'unknown' kategorisiyle dolduruldu.
+- Sayısal eksikler train medyanıyla doldurulacak şekilde ayarlandı.
+- Kategorik değişkenlere one-hot encoding uygulandı.
+- Sayısal değişkenler RobustScaler ile ölçeklendi.
+- Geçerli uç değerler silinmedi; dayanıklı ölçekleme tercih edildi.
+- was_previously_contacted, total_contacts ve has_any_loan üretildi.
+- Tüm öğrenilen dönüşümler yalnızca train kümesinde fit edildi.

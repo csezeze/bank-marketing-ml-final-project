@@ -1,0 +1,22 @@
+BANK MARKETING — FAZ 1 VERİ İNCELEME RAPORU
+================================================
+Boyut: 45211 satır, 17 sütun
+Sayısal sütun: 7
+Kategorik sütun: 10
+NaN olarak okunan eksik/unknown değer: 52124
+Metin olarak kalan 'unknown' değer: 0
+Tekrar eden satır: 0
+
+Hedef sınıf dağılımı:
+- no: 39922 (88.30%)
+- yes: 5289 (11.70%)
+
+Önemli modelleme notları:
+- Problem ikili sınıflandırmadır.
+- Pozitif sınıf azınlıktadır; accuracy tek başına kullanılmamalıdır.
+- UCI istemcisi kaynak verideki 'unknown' değerlerini NaN olarak okur.
+- Eksiklik her zaman bilgi yokluğu değildir; poutcome için önceki temas yokluğu anlamına gelebilir.
+- pdays=-1, önceki kampanyada iletişim kurulmadığını ifade eder.
+- duration görüşme sonrasında oluşur ve ana modelden çıkarılmalıdır.
+- pdays ve previous sıfır-ağırlıklı yapıdadır; klasik IQR sonucu yanıltıcı olabilir.
+- IQR işaretleri otomatik silme kararı değildir; iş anlamı incelenmelidir.

@@ -1,0 +1,2 @@
+top_fraction,contacted_customer_count,captured_positive_count,precision_at_top,recall_at_top,lift_at_top
+0.1,905,462,0.5104972375690607,0.43667296786389415,4.3633520976720375

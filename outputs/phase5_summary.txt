@@ -1,0 +1,34 @@
+BANK MARKETING — FAZ 5 NİHAİ TEST RAPORU
+=============================================
+Development boyutu (train+validation): 36168
+Test boyutu: 9043
+Karar eşiği: 0.50
+Test accuracy: 0.7937
+Test precision: 0.3080
+Test recall: 0.6125
+Test F1: 0.4099
+Test ROC-AUC: 0.7875
+Test PR-AUC: 0.4629
+Confusion matrix — TN=6529, FP=1456, FN=410, TP=648
+
+Kampanya top-%10 sonucu:
+- Önceliklendirilen müşteri: 905
+- Yakalanan gerçek abone: 462
+- Precision@10%: 0.5105
+- Recall@10%: 0.4367
+- Lift@10%: 4.36x
+
+Kilitli hiperparametreler:
+- n_estimators: 250
+- min_samples_split: 10
+- min_samples_leaf: 8
+- max_features: log2
+- max_depth: 16
+- class_weight: balanced_subsample
+
+Yorumlama notları:
+- Feature importance ilişki gösterir; nedensellik göstermez.
+- Impurity tabanlı önem çok kategorili/sürekli alanları kayırabilir.
+- Eşik değiştirilirse precision–recall dengesi yeniden değerlendirilmelidir.
+- Veri eski ve tek bir ülke/banka kampanyasına aittir.
+- Gerçek kullanım öncesinde güncel veri, kalibrasyon ve adillik kontrolü gerekir.
