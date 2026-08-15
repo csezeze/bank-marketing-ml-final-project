@@ -59,6 +59,7 @@ Bu nedenle `duration`:
 │   ├── 04_hyperparameter_tuning.ipynb
 │   └── 05_final_model_and_test_evaluation.ipynb
 ├── outputs/                  Üretilmiş tablo, rapor ve grafikler
+├── screenshots/              Proje sonuçlarının ekran görüntüleri
 ├── src/
 │   ├── download_data.py
 │   ├── features.py
@@ -250,6 +251,28 @@ Confusion matrix:
 | Gerçek: abone | 410 | 648 |
 
 Model pozitif müşterilerin %61,25'ini yakalamıştır. Precision değerinin %30,80 olması, daha fazla potansiyel aboneyi yakalamak karşılığında bazı gereksiz aramaların yapılacağını gösterir.
+
+## Proje çıktıları
+
+### Nihai test metrikleri
+
+![Nihai test metrikleri](screenshots/02_final_test_metrics.png)
+
+### Confusion matrix
+
+![Nihai model confusion matrix](screenshots/03_confusion_matrix.png)
+
+### ROC ve Precision–Recall eğrileri
+
+![ROC ve Precision–Recall eğrileri](screenshots/04_roc_pr_curves.png)
+
+### Kampanya hedefleme ve model açıklanabilirliği
+
+![Kampanya hedefleme sonucu](screenshots/05_campaign_targeting.png)
+
+![Random Forest öznitelik önemleri](screenshots/06_feature_importance.png)
+
+Notebook'un tamamını gösteren uzun ekran görüntüsü `screenshots/01_full_project_report.png` dosyasında bulunur.
 
 ## Bankacılık açısından sonuç
 
